@@ -1,7 +1,7 @@
 
 - **Node.js y Express:**
   - [Node.js Documentation](https://nodejs.org/en/docs/): Documentación oficial de Node.js.
-  - [Express.js Guide](https://expressjs.com/en/guide/): Guía oficial de Express.js.
+  - [Express.js Guide](https://expressjs.com/en/starter/hello-world.html): Guía oficial de Express.js.
 
 - **Google Cloud Functions y Serverless Apps:**
   - [Google Cloud Functions Documentation](https://cloud.google.com/functions/docs): Documentación oficial de Google Cloud Functions.
