@@ -39,3 +39,23 @@ Esta función es llamada por la Backend Cloud Function para obtener información
 Esta función es crucial para el funcionamiento general de la aplicación, ya que permite a los usuarios verificar la disponibilidad de horarios para reservas. Su implementación garantiza una experiencia de usuario más intuitiva y eficiente, al proporcionar información precisa sobre los horarios disponibles. Además, forma parte de la arquitectura orientada a servicios al ser un servicio independiente y altamente escalable en Google Cloud Functions.
 
 ## Integración con Google Cloud Natural Language API
+### Función:
+Esta Cloud Function maneja las solicitudes de retroalimentación del usuario para analizar el sentimiento asociado al feedback proporcionado y almacenarlo.
+
+### Entrada:
+Recibe un objeto `req` que contiene la solicitud HTTP con el feedback del usuario en el cuerpo de la solicitud (`req.body.feedback`).
+
+### Salida Esperada:
+Envía una respuesta HTTP con un mensaje de confirmación (`res.status(statusCodes.OK).send({ message })`) basado en el sentimiento analizado.
+
+### Módulos Utilizados:
+- **@google-cloud/language:** Utilizado para acceder a la API de Google Cloud Natural Language y realizar el análisis de sentimiento del feedback del usuario.
+
+### Relación con otras funciones:
+- **Relación con detectEmotion:** Utiliza la función `detectEmotion` para analizar el sentimiento del feedback proporcionado.
+- **Relación con saveFeedback:** Utiliza la función `saveFeedback` para guardar el feedback junto con su sentimiento en Google Cloud Storage.
+
+### Contribución al funcionamiento general:
+Esta función es crucial para procesar la retroalimentación del usuario, analizando su sentimiento y almacenándolo para futuros análisis. Ayuda a mejorar la interacción usuario-aplicación al proporcionar respuestas apropiadas según el sentimiento detectado.
+
+
