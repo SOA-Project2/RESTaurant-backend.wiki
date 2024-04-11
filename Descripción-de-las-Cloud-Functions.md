@@ -55,7 +55,7 @@ Envía una respuesta HTTP con un mensaje de confirmación (`res.status(statusCod
 - **Relación con detectEmotion:** Utiliza la función `detectEmotion` para analizar el sentimiento del feedback proporcionado.
 - **Relación con saveFeedback:** Utiliza la función `saveFeedback` para guardar el feedback junto con su sentimiento en Google Cloud Storage.
 
-### Contribución al funcionamiento general:
+### Contribución al Funcionamiento General de la Aplicación:
 Esta función es crucial para procesar la retroalimentación del usuario, analizando su sentimiento y almacenándolo para futuros análisis. Ayuda a mejorar la interacción usuario-aplicación al proporcionar respuestas apropiadas según el sentimiento detectado.
 
 
