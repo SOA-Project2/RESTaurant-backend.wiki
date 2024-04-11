@@ -23,6 +23,12 @@ Las pruebas unitarias se enfocan en validar el comportamiento de la ruta GET /sc
 
 
 ## Integración con Google Cloud Natural Language API
+En el caso de PostFeedback.js se testeó mediante Jest creando un PostFeedback.spec.js con los siguientes tests para verificar el correcto manejo de errores dentro de él mismo.
+- Test de Éxito (200):
+Este test verifica si la ruta responde con un código de estado 200 en caso de que la solicitud sea procesada correctamente. Se envía un feedback válido en el cuerpo de la solicitud y se espera que la ruta responda con un código de estado 200.
+
+- Test de Solicitud Incorrecta (400):
+Este test evalúa si la ruta responde con un código de estado 400 en caso de que la solicitud contenga un feedback vacío. Se envía un feedback vacío en el cuerpo de la solicitud y se espera que la ruta responda con un código de estado 400.
 
 ## Estrategias de Manejo de Errores:
 Validación de Parámetros: Se realizan comprobaciones para asegurar que los parámetros proporcionados en las solicitudes sean válidos y cumplan con los requisitos esperados.
