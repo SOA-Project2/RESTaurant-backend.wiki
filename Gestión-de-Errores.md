@@ -22,10 +22,9 @@
 
 ## 3. Error 500 - Error Interno del Servidor
 
-### Controladores: `getRecommendation`, `getHourSuggestion`, `submitFeedback`, `getFeedback`
+### Controladores: `Recommendations`, `HourSuggestions`, `SendFeedback`
 
 - **Escenario 1 (Cualquier controlador):**
   - **Solicitud:** Se produce un error interno en el servidor al procesar la solicitud.
   - **Resultado:** La aplicación devuelve un error 500 con el mensaje "Error interno del servidor".
 
-Estos ejemplos están relacionados directamente con los controladores proporcionados, mostrando cómo se manejan los diferentes tipos de errores en cada uno de ellos.
