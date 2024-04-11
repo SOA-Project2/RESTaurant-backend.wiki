@@ -43,7 +43,9 @@ Esta función es crucial para el funcionamiento general de la aplicación, ya qu
 Esta Cloud Function maneja las solicitudes de retroalimentación del usuario para analizar el sentimiento asociado al feedback proporcionado y almacenarlo.
 
 ### Entrada:
-Recibe un objeto `req` que contiene la solicitud HTTP con el feedback del usuario en el cuerpo de la solicitud (`req.body.feedback`).
+- req: Objeto de solicitud HTTP que contiene los parámetros de la solicitud.
+- res: Objeto de respuesta HTTP que se utilizará para enviar la respuesta al cliente.
+- next: Función de middleware para pasar el control al siguiente middleware.'
 
 ### Salida Esperada:
 Envía una respuesta HTTP con un mensaje de confirmación (`res.status(statusCodes.OK).send({ message })`) basado en el sentimiento analizado.
