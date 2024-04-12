@@ -2,8 +2,6 @@
 
 ## 1. Error 404 - Recurso No Encontrado
 
-### Controlador: `Recommendations`
-
 - **Escenario 1:** 
   - **Solicitud:** El usuario solicita una recomendación de comida para un plato que no está disponible en el sistema.
   - **Resultado:** La aplicación devuelve un error 404 con el mensaje "No se pudo encontrar una recomendación para ese plato".
@@ -13,8 +11,6 @@
   - **Resultado:** La aplicación devuelve un error 404 con el mensaje "No hay ningún día disponible".
 
 ## 2. Error 400 - Solicitud Incorrecta
-
-### Controladores: `Recommendations`, `HourSuggestions`
 
 - **Escenario 1 (getRecommendation):**
   - **Solicitud:** El usuario solicita una recomendación de comida pero no proporciona ningún parámetro.
@@ -30,8 +26,6 @@
 
 
 ## 3. Error 500 - Error Interno del Servidor
-
-### Controladores: `Recommendations`, `HourSuggestions`, `SendFeedback`
 
 - **Escenario 1 (Cualquier controlador):**
   - **Solicitud:** Se produce un error interno en el servidor al procesar la solicitud.
