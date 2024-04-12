@@ -1,6 +1,5 @@
-## Frontend Cloud Function
-
 ## Backend Cloud Function
+En el backend se realizan pruebas de integración de todos los servicios. Cada prueba tiene un propósito específico: desde verificar la respuesta adecuada para solicitudes de recomendaciones y sugerencias de hora, hasta asegurarse de que la aplicación maneje correctamente casos de error como retroalimentación vacía o parámetros de consulta inválidos. Al ejecutar estas pruebas de manera regular, se verifica que las rutas de la aplicación funcionen según lo esperado en una variedad de escenarios, garantizando así la calidad y la consistencia del código.
 
 ## Recomendación de Comida Cloud Function
 - RecommendationError.js:
