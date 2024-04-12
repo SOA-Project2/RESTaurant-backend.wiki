@@ -1,6 +1,8 @@
 ## Frontend Cloud Function
 
 ## Backend Cloud Function
+Esta función es el núcleo de la lógica de la aplicación. Se encargar de manejar las solicitudes del frontend, procesarlas y proporcionar respuestas
+adecuadas. Se encarga de realizar el manejo de errores y la integración de las demás funciones. Por lo que sea crea un API RESTful que proporciona la obtención de recomendaciones de menú, sugerencias de hora, envío y recuperación de retroalimentación, y acceso al menú del restaurante. La aplicación está configurada para permitir solicitudes CORS desde http://localhost:5555/, lo que facilita el desarrollo y la integración con clientes web. Con el fin de mantener un código modular y organizado, la aplicación utiliza controladores para manejar diferentes rutas y operaciones lógicas asociadas a cada una.
 
 ## Recomendación de Comida Cloud Function
 Esta función se encarga de gestionar las solicitudes para obtener recomendaciones personalizadas de comidas basadas en los parámetros proporcionados por el usuario. Recibe parámetros de consulta (query) a través de la URL y valida si los parámetros son válidos y corresponden a comidas disponibles en el menú.
