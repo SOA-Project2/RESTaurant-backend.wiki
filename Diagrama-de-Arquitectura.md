@@ -1,1 +1,1 @@
-![imagen](https://github.com/SOA-Project2/RESTaurant-backend/assets/85602062/ded87c0d-4f87-49eb-9afa-f26c6f90470b)
+![imagen](https://github.com/SOA-Project2/RESTaurant-backend/assets/85602062/45cbb66f-d9f6-4197-93ff-79a76a2196a8)
