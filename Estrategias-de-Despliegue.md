@@ -7,7 +7,7 @@
 
 ## Despliegue automatizado con integración continua (CI)
 
-- Se configuró un proceso de integración continua que desencadene automáticamente el despliegue de Cloud Functions cada vez que se realice un cambio en el repositorio de código. Especificamente cuando se realiza un commit a main. 
+- Se configuró un proceso de integración continua que realiza automáticamente el despliegue de Cloud Functions cada vez que se realice un cambio en el repositorio de código. Especificamente cuando se realiza un commit a main, también se puede realizar de manera manual.
 - Herramientas de CI/CD como GitHub Actions o GitLab CI/CD pueden ser utilizadas para automatizar el proceso de despliegue. En relación al proyecto se decidió optar por GitHub Actions. 
 - Esto permite que cambios en el código se implemente de manera rápida y consistente en el entorno de producción. De esta forma se pueden evitar errores humanos. 
 
